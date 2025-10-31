@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>5th Dutch Endoscopic Ear Surgery Course — Amsterdam UMC</title>
+
+  <!-- Favicons (geen social preview tags) -->
+  <link rel="icon" type="image/png" href="ear-icon.png">
+  <link rel="icon" type="image/x-icon" href="ear-icon.ico">
+  <link rel="apple-touch-icon" href="ear-icon.png">
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Inschrijving & Registration — 5th Dutch Endoscopic Ear Surgery Course, 23–24 March 2026, Amsterdam UMC.">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .brand-grad { background: linear-gradient(90deg, #f97316 0%, #0f766e 100%); }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+    .ear-badge { box-shadow: 0 3px 10px rgba(0,0,0,.12); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <header class="bg-white border-b sticky top-0 z-40">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 min-w-0">
+        <img src="Amsterdam-UMC_Logo_CMYK_C_300dpi.png" alt="Amsterdam UMC" class="h-8 w-auto"/>
+        <span class="font-semibold tracking-tight truncate">Amsterdam UMC · ORL-HNS</span>
+        <!-- Oor-icoon rechts naast de tekst -->
+        <img src="ear-icon.png" alt="Ear icon" class="h-5 w-5 rounded-full ring-1 ring-slate-200/70 ml-2 ear-badge"/>
+      </div>
+      <div class="flex items-center gap-2 text-sm">
+        <button id="btn-nl" class="px-3 py-1 rounded-lg border">NL</button>
+        <button id="btn-en" class="px-3 py-1 rounded-lg border">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="brand-grad text-white">
+    <div class="max-w-5xl mx-auto px-6 py-14">
+      <p class="uppercase tracking-widest text-white/90 text-xs" data-lang="nl">Cursus</p>
+      <p class="uppercase tracking-widest text-white/90 text-xs" data-lang="en">Course</p>
+      <h1 class="text-3xl sm:text-4xl font-bold leading-tight mt-1">5th Dutch Endoscopic Ear Surgery Course</h1>
+      <p class="mt-3 text-lg" data-lang="nl">23–24 maart 2026 · Amsterdam UMC</p>
+      <p class="mt-3 text-lg" data-lang="en">23–24 March 2026 · Amsterdam UMC</p>
+
+      <!-- Eén CTA-groep (wisselt mee met taal) -->
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a id="cta-primary" href="#form-section" class="inline-flex items-center rounded-2xl px-5 py-3 bg-white text-slate-900 font-medium">Schrijf je in</a>
+        <a id="cta-secondary" href="#programma" class="inline-flex items-center rounded-2xl px-5 py-3 ring-1 ring-white/60">Bekijk programma</a>
+        <a id="cta-flyer" href="EES_course_flyer.pdf" class="inline-flex items-center rounded-2xl px-5 py-3 ring-1 ring-white/60" download>Download flyer (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="max-w-5xl mx-auto px-6 py-10 space-y-10">
+    <!-- Over / About -->
+    <section class="bg-white shadow-sm rounded-2xl p-6" data-lang="nl">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="md:col-span-2">
+          <h2 class="text-xl font-semibold mb-3">Over de cursus</h2>
+          <p class="text-slate-700">Hands-on cursus rondom transcanale endoscopische oorchirurgie (TEES) met dissectie op twee fresh-frozen cadaverpreparaten, ondersteund door gerichte key-lectures en live demonstraties door (inter)nationale faculty.</p>
+          <ul class="mt-4 text-slate-700 list-disc list-inside space-y-1">
+            <li>Doelgroep: ENT/Keel-Neus-Oor artsen (max. 10 deelnemers)</li>
+            <li>Taal: Engels/Nederlands</li>
+            <li>Course fee: € 1.000 (lunch & coursedinner inbegrepen)</li>
+          </ul>
+        </div>
+        <aside class="bg-slate-50 rounded-xl p-4 border">
+          <h3 class="font-semibold">Faculty</h3>
+          <ul class="mt-2 text-sm space-y-1">
+            <li><strong>Course director:</strong> Dr. Maarten de Wolf</li>
+            <li><strong>International:</strong> Dr. Chris Coulson (Birmingham, UK)</li>
+            <li><strong>Local:</strong> Dr. Erik van Spronsen · Dr. Fenna Ebbens</li>
+            <li><strong>Guest:</strong> Dr. Hayk Bazil (Amphia, Breda)</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="bg-white shadow-sm rounded-2xl p-6" data-lang="en">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="md:col-span-2">
+          <h2 class="text-xl font-semibold mb-3">About the course</h2>
+          <p class="text-slate-700">Hands-on course on transcanal endoscopic ear surgery (TEES) with dissection on two fresh-frozen cadaver specimens, supported by targeted key-lectures and live demonstrations by (inter)national faculty.</p>
+          <ul class="mt-4 text-slate-700 list-disc list-inside space-y-1">
+            <li>Audience: ENT surgeons (max. 10 participants)</li>
+            <li>Language: English/Dutch</li>
+            <li>Course fee: € 1,000 (lunch & course dinner included)</li>
+          </ul>
+        </div>
+        <aside class="bg-slate-50 rounded-xl p-4 border">
+          <h3 class="font-semibold">Faculty</h3>
+          <ul class="mt-2 text-sm space-y-1">
+            <li><strong>Course director:</strong> Dr Maarten de Wolf</li>
+            <li><strong>International:</strong> Dr Chris Coulson (Birmingham, UK)</li>
+            <li><strong>Local:</strong> Dr Erik van Spronsen · Dr Fenna Ebbens</li>
+            <li><strong>Guest:</strong> Dr Hayk Bazil (Amphia, Breda)</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Programma / Programme -->
+    <section class="bg-white shadow-sm rounded-2xl p-6" data-lang="nl" id="programma">
+      <h2 class="text-xl font-semibold mb-4">Programma</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="p-4 rounded-xl border">
+          <h3 class="font-semibold">Maandag 23 maart 2026</h3>
+          <ul class="mt-2 text-sm space-y-1">
+            <li><strong>08:30</strong> Coffee & registratie</li>
+            <li><strong>09:00</strong> Welcome · Intro to TEES · Principles · Physiology · Endoscopic Anatomy</li>
+            <li><strong>10:15</strong> Coffee</li>
+            <li>TEES equipment & instrumentation · Endoscopic tympanoplasty</li>
+            <li><strong>11:30</strong> Lunch</li>
+            <li><strong>13:00</strong> Demonstration: transcanal approach & middle ear dissection</li>
+            <li><strong>13:30</strong> Hands‑on Dissection (1st specimen)</li>
+            <li>Focus: tympanomeatal flap · entering middle ear · removal of ossicles · identification of structures · transcanal atticotoantrotomy · endoscopic ossiculoplasty</li>
+            <li><strong>15:15</strong> Tea</li>
+            <li><strong>17:30</strong> Q&A</li>
+            <li><strong>19:00</strong> Course dinner</li>
+          </ul>
+        </div>
+        <div class="p-4 rounded-xl border">
+          <h3 class="font-semibold">Dinsdag 24 maart 2026</h3>
+          <ul class="mt-2 text-sm space-y-1">
+            <li><strong>08:30</strong> Coffee</li>
+            <li><strong>09:00</strong> Endoscopic & obliteration surgery · Middle ear & cholesteatoma · Intro to advanced EES</li>
+            <li><strong>10:30</strong> Coffee / move to lab</li>
+            <li>Regular combined approach · Tympanoplasty</li>
+            <li><strong>13:00</strong> Lunch</li>
+            <li><strong>13:30</strong> Hands‑on Dissection (2nd specimen)</li>
+            <li>Focus: cholesteatoma removal · endoscopic obliteration · endoscopic ossiculoplasty</li>
+            <li><strong>15:00</strong> Q&A · End of course</li>
+          </ul>
+        </div>
+      </div>
+      <p class="text-xs text-slate-500 mt-4">Programma onder voorbehoud van wijzigingen.</p>
+    </section>
+
+    <section class="bg-white shadow-sm rounded-2xl p-6" data-lang="en" id="programme">
+      <h2 class="text-xl font-semibold mb-4">Programme</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="p-4 rounded-xl border">
+          <h3 class="font-semibold">Monday 23 March 2026</h3>
+          <ul class="mt-2 text-sm space-y-1">
+            <li><strong>08:30</strong> Coffee & registration</li>
+            <li><strong>09:00</strong> Welcome · Intro to TEES · Principles · Physiology · Endoscopic anatomy</li>
+            <li><strong>10:15</strong> Coffee</li>
+            <li>TEES equipment & instrumentation · Endoscopic tympanoplasty</li>
+            <li><strong>11:30</strong> Lunch</li>
+            <li><strong>13:00</strong> Demonstration: transcanal approach & middle ear dissection</li>
+            <li><strong>13:30</strong> Hands‑on dissection (1st specimen)</li>
+            <li>Focus: tympanomeatal flap · entering middle ear · removal of ossicles · identification of structures · transcanal atticotoantrotomy · endoscopic ossiculoplasty</li>
+            <li><strong>15:15</strong> Tea</li>
+            <li><strong>17:30</strong> Q&A</li>
+            <li><strong>19:00</strong> Course dinner</li>
+          </ul>
+        </div>
+        <div class="p-4 rounded-xl border">
+          <h3 class="font-semibold">Tuesday 24 March 2026</h3>
+          <ul class="mt-2 text-sm space-y-1">
+            <li><strong>08:30</strong> Coffee</li>
+            <li><strong>09:00</strong> Endoscopic & obliteration surgery · Middle ear & cholesteatoma · Intro to advanced EES</li>
+            <li><strong>10:30</strong> Coffee / move to lab</li>
+            <li>Regular combined approach · Tympanoplasty</li>
+            <li><strong>13:00</strong> Lunch</li>
+            <li><strong>13:30</strong> Hands‑on dissection (2nd specimen)</li>
+            <li>Focus: cholesteatoma removal · endoscopic obliteration · endoscopic ossiculoplasty</li>
+            <li><strong>15:00</strong> Q&A · End of course</li>
+          </ul>
+        </div>
+      </div>
+      <p class="text-xs text-slate-500 mt-4">Programme subject to change.</p>
+    </section>
+
+    <!-- Locatie / Venue -->
+    <section class="bg-white shadow-sm rounded-2xl p-6" data-lang="nl">
+      <h2 class="text-xl font-semibold mb-3">Locatie</h2>
+      <p class="text-slate-700">Amsterdam UMC locatie VU<br>De Boelelaan 1105, 1081 HV Amsterdam, The Netherlands</p>
+      <div class="mt-4 grid sm:grid-cols-2 gap-4">
+        <a class="block rounded-xl border p-4 hover:bg-slate-50" href="https://maps.google.com/?q=De+Boelelaan+1105+1081+HV+Amsterdam" target="_blank">Open in Google Maps</a>
+        <a class="block rounded-xl border p-4 hover:bg-slate-50" href="mailto:Otologycourse@amsterdamumc.nl">Contact: Otologycourse@amsterdamumc.nl</a>
+      </div>
+    </section>
+
+    <section class="bg-white shadow-sm rounded-2xl p-6" data-lang="en">
+      <h2 class="text-xl font-semibold mb-3">Venue</h2>
+      <p class="text-slate-700">Amsterdam UMC, VU location<br>De Boelelaan 1105, 1081 HV Amsterdam, The Netherlands</p>
+      <div class="mt-4 grid sm:grid-cols-2 gap-4">
+        <a class="block rounded-xl border p-4 hover:bg-slate-50" href="https://maps.google.com/?q=De+Boelelaan+1105+1081+HV+Amsterdam" target="_blank">Open in Google Maps</a>
+        <a class="block rounded-xl border p-4 hover:bg-slate-50" href="mailto:Otologycourse@amsterdamumc.nl">Contact: Otologycourse@amsterdamumc.nl</a>
+      </div>
+    </section>
+
+    <!-- Betalen / Payment -->
+    <section class="bg-white shadow-sm rounded-2xl p-6" data-lang="nl">
+      <h2 class="text-xl font-semibold mb-4">Betalen</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+        <div class="p-4 rounded-xl border">
+          <h3 class="font-semibold mb-2">Handmatige overboeking</h3>
+          <ul class="text-sm text-slate-700 space-y-1">
+            <li><strong>Bedrag:</strong> € 1.000</li>
+            <li><strong>Rekeningnaam:</strong> St. Aero</li>
+            <li><strong>Bank:</strong> ABN AMRO</li>
+            <li><strong>IBAN:</strong> NL52 ABNA 0451 0375 96</li>
+            <li><strong>BIC:</strong> ABNANL2A</li>
+            <li><strong>Omschrijving:</strong> EES Course 2026 – <em>jouw naam</em></li>
+          </ul>
+          <p class="mt-3 text-xs text-slate-500">Vergeet niet je naam en instelling te vermelden.</p>
+        </div>
+        <div class="p-4 rounded-xl border">
+          <h3 class="font-semibold mb-2">Online betaallink (optioneel)</h3>
+          <p class="text-sm text-slate-700 mb-3">Als je een provider (bijv. Mollie/Stripe) gebruikt, kun je hier een betaallink plaatsen.</p>
+          <a href="#" class="inline-flex items-center rounded-2xl px-5 py-3 bg-slate-900 text-white font-medium pointer-events-none opacity-60">Betaallink volgt</a>
+          <p class="mt-2 text-xs text-slate-500">Online betalingen brengen doorgaans transactiekosten met zich mee.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white shadow-sm rounded-2xl p-6" data-lang="en">
+      <h2 class="text-xl font-semibold mb-4">Payment</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+        <div class="p-4 rounded-xl border">
+          <h3 class="font-semibold mb-2">Bank transfer</h3>
+          <ul class="text-sm text-slate-700 space-y-1">
+            <li><strong>Amount:</strong> € 1,000</li>
+            <li><strong>Account name:</strong> St. Aero</li>
+            <li><strong>Bank:</strong> ABN AMRO</li>
+            <li><strong>IBAN:</strong> NL52 ABNA 0451 0375 96</li>
+            <li><strong>BIC:</strong> ABNANL2A</li>
+            <li><strong>Description:</strong> EES Course 2026 – <em>your name</em></li>
+          </ul>
+          <p class="mt-3 text-xs text-slate-500">Please include your name and institution in the description.</p>
+        </div>
+        <div class="p-4 rounded-xl border">
+          <h3 class="font-semibold mb-2">Online payment link (optional)</h3>
+          <p class="text-sm text-slate-700 mb-3">If you use a provider (e.g. Mollie/Stripe), you can place a payment link here.</p>
+          <a href="#" class="inline-flex items-center rounded-2xl px-5 py-3 bg-slate-900 text-white font-medium pointer-events-none opacity-60">Payment link to follow</a>
+          <p class="mt-2 text-xs text-slate-500">Online payments usually incur transaction fees.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulier -->
+    <section class="bg-white shadow-sm rounded-2xl p-6" id="form-section">
+      <h2 class="text-xl font-semibold mb-4" id="form-title">Inschrijven</h2>
+      <p class="text-slate-700 mb-4" id="form-desc">Maximaal 10 ENT‑deelnemers. <em>First registered, first served.</em> Na verzenden ontvang je een bevestiging en aanvullende informatie.</p>
+
+      <form action="https://formspree.io/f/xovkgbqb" method="POST" class="grid gap-4 sm:grid-cols-2">
+        <div class="sm:col-span-2">
+          <label class="block text-sm font-medium" id="label-name">Volledige naam</label>
+          <input name="name" required class="mt-1 w-full rounded-xl border-slate-300 focus:border-slate-900 focus:ring-slate-900" placeholder="Voor- en achternaam"/>
+        </div>
+        <div>
+          <label class="block text-sm font-medium" id="label-email">E‑mail</label>
+          <input type="email" name="email" required class="mt-1 w-full rounded-xl border-slate-300 focus:border-slate-900 focus:ring-slate-900" placeholder="jij@ziekenhuis.nl"/>
+        </div>
+        <div>
+          <label class="block text-sm font-medium" id="label-role">Functie / Rol</label>
+          <input name="role" class="mt-1 w-full rounded-xl border-slate-300 focus:border-slate-900 focus:ring-slate-900" placeholder="ENT / AIOS / Fellow"/>
+        </div>
+        <div class="sm:col-span-2">
+          <label class="block text-sm font-medium" id="label-institution">Instelling</label>
+          <input name="institution" class="mt-1 w-full rounded-xl border-slate-300 focus:border-slate-900 focus:ring-slate-900" placeholder="Ziekenhuis / Universitair Medisch Centrum"/>
+        </div>
+
+        <!-- Nieuw: dinerkeuze -->
+        <div class="sm:col-span-2">
+          <h3 class="text-md font-semibold mt-2 mb-1" id="label-dinner">Diner</h3>
+          <div class="flex flex-col gap-1">
+            <label class="inline-flex items-center">
+              <input type="radio" name="dinner" value="Ik eet graag mee op maandag" required class="mr-2">
+              <span id="label-dinner-yes">Ik eet graag mee op maandag</span>
+            </label>
+            <label class="inline-flex items-center">
+              <input type="radio" name="dinner" value="Helaas, ik eet niet mee" class="mr-2">
+              <span id="label-dinner-no">Helaas, ik eet niet mee</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Nieuw: dieetwensen -->
+        <div class="sm:col-span-2">
+          <h3 class="text-md font-semibold mt-2 mb-1" id="label-diet">Dieetwensen</h3>
+          <textarea name="notes" rows="4" class="mt-1 w-full rounded-xl border-slate-300 focus:border-slate-900 focus:ring-slate-900" placeholder="Bijv. vegetarisch, factuur t.a.v.…"></textarea>
+        </div>
+
+        <div class="sm:col-span-2 flex items-start gap-2">
+          <input type="checkbox" required class="mt-1"/>
+          <p class="text-sm text-slate-700" id="consent-text">Ik ga akkoord met verwerking van mijn gegevens t.b.v. deze cursus en communicatie hierover.</p>
+        </div>
+        <div class="sm:col-span-2">
+          <button id="submit-btn" class="inline-flex items-center rounded-2xl px-5 py-3 bg-slate-900 text-white font-medium hover:bg-black">Verstuur inschrijving</button>
+        </div>
+      </form>
+
+      <p id="form-success" class="hidden mt-4 p-4 bg-green-100 text-green-800 rounded-xl text-sm">
+        ✅ Dank voor je inschrijving. Je ontvangt binnenkort reactie met bevestiging van deelname en betaalinformatie.
+      </p>
+    </section>
+
+    <section class="text-center text-sm text-slate-600 py-8">
+      <p>&copy; <span id="jaar"></span> Amsterdam UMC · 5th Dutch Endoscopic Ear Surgery Course</p>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('jaar').textContent = new Date().getFullYear();
+
+    const dict = {
+      nl: {
+        ctaPrimary: 'Schrijf je in', ctaPrimaryHref: '#form-section',
+        ctaSecondary: 'Bekijk programma', ctaSecondaryHref: '#programma',
+        ctaFlyer: 'Download flyer (PDF)',
+        formTitle: 'Inschrijven',
+        formDesc: 'Maximaal 10 ENT‑deelnemers. <em>First registered, first served.</em> Na verzenden ontvang je een bevestiging en aanvullende informatie.',
+        labels: { name: 'Volledige naam', email: 'E‑mail', role: 'Functie / Rol', institution: 'Instelling', notes: 'Opmerkingen (dieetwensen, factuurgegevens, vragen)' },
+        ph: { name: 'Voor- en achternaam', email: 'jij@ziekenhuis.nl', role: 'ENT / AIOS / Fellow', institution: 'Ziekenhuis / Universitair Medisch Centrum', notes: 'Bijv. vegetarisch, factuur t.a.v.…' },
+        consent: 'Ik ga akkoord met verwerking van mijn gegevens t.b.v. deze cursus en communicatie hierover.',
+        submit: 'Verstuur inschrijving',
+        success: '✅ Dank voor je inschrijving. Je ontvangt binnenkort reactie met bevestiging van deelname en betaalinformatie.',
+        dinnerLabel: 'Diner',
+        dinnerYes: 'Ik eet graag mee op maandag',
+        dinnerNo: 'Helaas, ik eet niet mee',
+        dietLabel: 'Dieetwensen'
+      },
+      en: {
+        ctaPrimary: 'Register now', ctaPrimaryHref: '#form-section',
+        ctaSecondary: 'View programme', ctaSecondaryHref: '#programme',
+        ctaFlyer: 'Download flyer (PDF)',
+        formTitle: 'Register',
+        formDesc: 'Maximum 10 ENT participants. <em>First registered, first served.</em> After submission you will receive a confirmation and further information.',
+        labels: { name: 'Full name', email: 'Email', role: 'Role', institution: 'Institution', notes: 'Notes (dietary, invoice, questions)' },
+        ph: { name: 'First and last name', email: 'you@hospital.com', role: 'ENT / Resident / Fellow', institution: 'Hospital / University Medical Center', notes: 'E.g. vegetarian, invoice to …' },
+        consent: 'I agree to the processing of my data for this course and related communications.',
+        submit: 'Submit registration',
+        success: '✅ Thank you for your registration. You will receive a response soon with confirmation of participation and payment information.',
+        dinnerLabel: 'Dinner',
+        dinnerYes: 'I will join the course dinner on Monday',
+        dinnerNo: 'Unfortunately, I will not join the dinner',
+        dietLabel: 'Dietary requirements'
+      }
+    };
+
+    const btnNl = document.getElementById('btn-nl');
+    const btnEn = document.getElementById('btn-en');
+    const langEls = document.querySelectorAll('[data-lang]');
+    const ctaPrimary = document.getElementById('cta-primary');
+    const ctaSecondary = document.getElementById('cta-secondary');
+    const ctaFlyer = document.getElementById('cta-flyer');
+
+    function setLang(lang) {
+      localStorage.setItem('ees_lang', lang);
+      document.documentElement.lang = lang;
+      langEls.forEach(el => el.classList.toggle('active', el.getAttribute('data-lang') === lang));
+
+      const d = dict[lang];
+      // CTA
+      ctaPrimary.textContent = d.ctaPrimary;
+      ctaPrimary.setAttribute('href', d.ctaPrimaryHref);
+      ctaSecondary.textContent = d.ctaSecondary;
+      ctaSecondary.setAttribute('href', d.ctaSecondaryHref);
+      ctaFlyer.textContent = d.ctaFlyer;
+
+      // Form
+      document.getElementById('form-title').innerHTML = d.formTitle;
+      document.getElementById('form-desc').innerHTML = d.formDesc;
+      document.getElementById('label-name').textContent = d.labels.name;
+      document.getElementById('label-email').textContent = d.labels.email;
+      document.getElementById('label-role').textContent = d.labels.role;
+      document.getElementById('label-institution').textContent = d.labels.institution;
+      document.getElementById('label-notes').textContent = d.labels.notes;
+      document.getElementById('consent-text').textContent = d.consent;
+      document.getElementById('submit-btn').textContent = d.submit;
+      document.getElementById('label-dinner').textContent = d.dinnerLabel;
+      document.getElementById('label-dinner-yes').textContent = d.dinnerYes;
+      document.getElementById('label-dinner-no').textContent = d.dinnerNo;
+      document.getElementById('label-diet').textContent = d.dietLabel;
+
+      const form = document.querySelector('#form-section form');
+      form.querySelector('input[name="name"]').placeholder = d.ph.name;
+      form.querySelector('input[name="email"]').placeholder = d.ph.email;
+      form.querySelector('input[name="role"]').placeholder = d.ph.role;
+      form.querySelector('input[name="institution"]').placeholder = d.ph.institution;
+      form.querySelector('textarea[name="notes"]').placeholder = d.ph.notes;
+
+      // Active stijl voor NL/EN knop
+      btnNl.classList.toggle('bg-slate-900', lang === 'nl');
+      btnNl.classList.toggle('text-white', lang === 'nl');
+      btnEn.classList.toggle('bg-slate-900', lang === 'en');
+      btnEn.classList.toggle('text-white', lang === 'en');
+    }
+
+    btnNl.addEventListener('click', () => setLang('nl'));
+    btnEn.addEventListener('click', () => setLang('en'));
+    setLang(localStorage.getItem('ees_lang') || 'nl');
+
+    // Formspree submit + succesmelding
+    const form = document.querySelector('#form-section form');
+    const successMsg = document.getElementById('form-success');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      try {
+        const response = await fetch(form.action, {
+          method: form.method,
+          body: data,
+          headers: { 'Accept': 'application/json' }
+        });
+        if (response.ok) {
+          form.reset();
+          successMsg.textContent = dict[document.documentElement.lang].success;
+          successMsg.classList.remove('hidden');
+          successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          alert(document.documentElement.lang === 'en' ? 'Submission failed. Please try again later.' : 'Verzenden mislukt. Probeer het later opnieuw.');
+        }
+      } catch (err) {
+        alert(document.documentElement.lang === 'en' ? 'Submission failed. Please check your connection and try again.' : 'Verzenden mislukt. Controleer je internetverbinding en probeer opnieuw.');
+      }
+    });
+  </script>
+</body>
+</html>
